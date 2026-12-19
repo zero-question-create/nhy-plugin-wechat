@@ -36,7 +36,7 @@ from plugins.chat_store import ChatStore
 
 PROJECT_DIR = Path(__file__).resolve().parents[2]
 CONFIG_PATH = str(PROJECT_DIR / "config" / "wechat_manifest.json")
-CONFIG_EXAMPLE_PATH = str(PROJECT_DIR / "config" / "wechat_manifest.example.json")
+CONFIG_EXAMPLE_PATH = str(Path(__file__).resolve().parent / "defaults" / "wechat_manifest.json")
 
 logger = logging.getLogger("WeChat")
 
